@@ -7,7 +7,7 @@
 
 ## About Me
 
-I am a bilingual graduate in Mathematics and Data Analysis Master's from Seville University, currently working as a Data Engineer. I am passionate about data science, machine learning, and their applications in general but specially in the Life Sciences industry. Currently gaining valuable experience in developing and maintaining APIs and machine learning models. Also integrating services with an Angular web UI.
+I am a bilingual graduate in Mathematics and Data Analysis Master's from Seville University, currently working as a Data Engineer. I am passionate about data science, machine learning, and their applications in general but specially in the Life Sciences industry. Currently gaining valuable experience in developing deep learning PPO models in ROS2 framework and Python Big Data pipelines for financial Hedge Accounting data on HDFS databases.
 
 ### 🔭 I’m currently working on
 
